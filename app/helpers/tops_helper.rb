@@ -2,25 +2,25 @@ module TopsHelper
   # LP / トップから内部リンクする代表記事（Draftiy app ジャンル）
   FEATURED_COLUMNS = {
     top: [
-      { title: "フォーム営業とは何か？営業プロセス全体像の解説", path: "/columns/app-complete-guide" },
+      { title: "問い合わせフォーム営業とは？成果・やり方・自動化まで完全解説", path: "/columns/inquiry-form-sales" },
       { title: "問い合わせフォーム営業は有効か？送信率100%を実現する運用設計と注意点", path: "/columns/inquiry-form-sales-effectiveness" },
       { title: "営業代行を利用する際の注意点と失敗しないためのポイント", path: "/columns/sales-outsourcing-failure-cases-app" },
-      { title: "【AI営業リスト生成】AI・プログラミング・人のシナジーを活かしたリスト制作の最大化", path: "/columns/ai-sales-list-generation" },
-      { title: "問い合わせ営業の進め方｜リスト作成から商談化までの流れ", path: "/columns/inquiry-sales-process" }
+      { title: "累計30,000件以上のアポ獲得経験を持つプロ集団が明かす、アポが取れるリスト制作プロセス", path: "/columns/apo-takumi-appointment-list-process" },
+      { title: "問い合わせフォーム営業代行とは｜費用・成果・失敗しない選び方", path: "/columns/inquiry-form-sales-agency" }
     ],
     okurite: [
-      { title: "フォーム営業とは何か？営業プロセス全体像の解説", path: "/columns/app-complete-guide" },
+      { title: "問い合わせフォーム営業とは？成果・やり方・自動化まで完全解説", path: "/columns/inquiry-form-sales" },
       { title: "問い合わせフォーム営業は有効か？送信率100%を実現する運用設計と注意点", path: "/columns/inquiry-form-sales-effectiveness" },
       { title: "フォーム営業の自動化とは？仕組みと導入ステップを解説", path: "/columns/form-sales-automation" },
-      { title: "問い合わせフォーム営業を自動化するメリット・デメリット", path: "/columns/contact-form-sales-automation" },
-      { title: "人力営業と問い合わせフォーム営業自動化の違い｜コストと成果を比較", path: "/columns/human-sales-vs-automation" }
+      { title: "フォーム営業の自動送信は違法？法律と注意点を解説", path: "/columns/form-sales-automatic-sending-illegal" },
+      { title: "問い合わせフォーム営業代行とは｜費用・成果・失敗しない選び方", path: "/columns/inquiry-form-sales-agency" }
     ],
     sales: [
       { title: "営業代行を利用する際の注意点と失敗しないためのポイント", path: "/columns/sales-outsourcing-failure-cases-app" },
       { title: "営業代行で失敗しない！BtoB企業が知っておくべき業界構造と主要プレイヤー", path: "/columns/btob-sales-agency" },
-      { title: "テレアポ型営業代行を導入すべきか？ BtoB企業の新規商談獲得における実務的判断基準", path: "/columns/btob-sales-outsourcing-telemarketing-meeting-app" },
-      { title: "営業代行業者選びの失敗を避けるためのチェックリスト", path: "/columns/eigyou-daiyou-gyousha-sentaku-checklist" },
-      { title: "【完全版】アウトバウンド営業の教科書：最新AI×プロの技術で商談を最大化する方法", path: "/columns/outbound-sales-guide" }
+      { title: "テレアポ型営業代行完全ガイド", path: "/columns/teleapo-sales-agency-complete-guide" },
+      { title: "営業代行の契約時に確認すべき重要な項目", path: "/columns/eigyou-daiyou-contract-checklist" },
+      { title: "営業代行サービスの費用感：コスト対効果を徹底分析", path: "/columns/eigyou-daikou-service-cost-effectiveness" }
     ]
   }.freeze
 
